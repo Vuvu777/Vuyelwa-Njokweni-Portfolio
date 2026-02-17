@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vuvu's Digital Marketing Portfolio</title>
+  <style>
+    /* --- Color Palette --- */
+    :root {
+      --soft-yellow: #FFF9C4;
+      --muted-terracotta: #E1AFAF;
+      --pastel-green: #C8E6C9;
+      --cream: #FFFDF7;
+      --charcoal: #333333;
+    }
+
+    /* --- Global Styles --- */
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+    body { background-color: var(--cream); color: var(--charcoal); line-height: 1.6; }
+    a { text-decoration: none; color: inherit; }
+    section { padding: 80px 20px; }
+    h1, h2, h3 { margin-bottom: 20px; }
+
+    /* --- Logo --- */
+    .logo {
+      display: flex;
+      align-items: center;
+      font-size: 2rem;
+      font-weight: bold;
+      color: var(--muted-terracotta);
+    }
+    .logo svg { width: 40px; height: 40px; margin-right: 10px; }
+
+    /* --- Navigation --- */
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 40px;
+      background-color: var(--soft-yellow);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+    nav ul { display: flex; list-style: none; }
+    nav li { margin-left: 20px; font-weight: 500; cursor: pointer; transition: color 0.3s; }
+    nav li:hover { color: var(--muted-terracotta); }
+
+    /* --- Home Section --- */
+    #home {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      background-color: var(--soft-yellow);
+      text-align: center;
+    }
+    #home h1 { font-size: 3rem; margin-bottom: 10px; }
+    #home p { font-size: 1.2rem; max-width: 600px; }
+
+    /* --- About Section --- */
+    #about { background-color: var(--cream); text-align: center; }
+    #about p { max-width: 700px; margin: 0 auto; font-size: 1.1rem; }
+
+    /* --- Work Section --- */
+    #work { background-color: var(--pastel-green); }
+    .work-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px; }
+    .work-card {
+      background-color: var(--cream);
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+    .work-card:hover { transform: translateY(-5px); }
+
+    /* --- Case Studies Section --- */
+    #case-studies { background-color: var(--muted-terracotta); color: #fff; text-align: center; }
+    .case-card {
+      background-color: rgba(255,255,255,0.1);
+      padding: 20px;
+      border-radius: 10px;
+      margin-bottom: 20px;
+    }
+
+    /* --- Contact Section --- */
+    #contact { background-color: var(--cream); text-align: center; }
+    form {
+      display: flex;
+      flex-direction: column;
+      max-width: 400px;
+      margin: 0 auto;
+    }
+    input, textarea {
+      margin-bottom: 15px;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      font-size: 1rem;
+    }
+    button {
+      padding: 10px;
+      border: none;
+      border-radius: 5px;
+      background-color: var(--muted-terracotta);
+      color: #fff;
+      cursor: pointer;
+      transition: background 0.3s;
+      font-size: 1rem;
+    }
+    button:hover { background-color: var(--charcoal); }
+
+    /* --- Footer --- */
+    footer {
+      background-color: var(--soft-yellow);
+      padding: 20px;
+      text-align: center;
+      font-size: 0.9rem;
+    }
+
+    /* --- Responsive --- */
+    @media (max-width: 768px) {
+      nav ul { flex-direction: column; }
+      nav li { margin: 10px 0; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav>
+    <div class="logo">
+      <!-- SVG African Motif Logo with V -->
+      <svg viewBox="0 0 100 100">
+        <circle cx="50" cy="50" r="45" stroke="var(--muted-terracotta)" stroke-width="5" fill="none" />
+        <text x="50%" y="55%" text-anchor="middle" fill="var(--muted-terracotta)" font-size="50" font-family="Arial" dy=".3em">V</text>
+      </svg>
+      Vuvu
+    </div>
+    <ul>
+      <li onclick="document.getElementById('home').scrollIntoView({behavior:'smooth'})">Home</li>
+      <li onclick="document.getElementById('about').scrollIntoView({behavior:'smooth'})">About</li>
+      <li onclick="document.getElementById('work').scrollIntoView({behavior:'smooth'})">Work</li>
+      <li onclick="document.getElementById('case-studies').scrollIntoView({behavior:'smooth'})">Case Studies</li>
+      <li onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Contact</li>
+    </ul>
+  </nav>
+
+  <!-- Home Section -->
+  <section id="home">
+    <h1>Hi, I'm Vuvu</h1>
+    <p>Digital Marketing Assistant | Social Media Strategist | Content Creator</p>
+  </section>
+
+  <!-- About Section -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>I am an African queen embracing my culture and creativity. Passionate about crafting impactful digital campaigns, managing social media platforms, and telling stories that resonate. I combine strategy with creativity to deliver meaningful engagement and results.</p>
+  </section>
+
+  <!-- Work Section -->
+  <section id="work">
+    <h2>Work Experience</h2>
+    <div class="work-grid">
+      <div class="work-card">
+        <h3>DBZ Diesel Parts</h3>
+        <p>Social media management, poster design, and content creation for LinkedIn and Instagram campaigns.</p>
+      </div>
+      <div class="work-card">
+        <h3>Africa Outlook</h3>
+        <p>Authored an article that was published, highlighting marketing insights and strategy.</p>
+      </div>
+      <!-- Add more work cards as needed -->
+    </div>
+  </section>
+
+  <!-- Case Studies Section -->
+  <section id="case-studies">
+    <h2>Case Studies</h2>
+    <div class="case-card">
+      <h3>LinkedIn Growth Campaign</h3>
+      <p>Developed and executed LinkedIn content strategy that increased engagement and follower growth.</p>
+    </div>
+    <div class="case-card">
+      <h3>DBZ Diesel Parts Visual Campaign</h3>
+      <p>Designed creative visual posts for brand awareness and customer engagement across social platforms.</p>
+    </div>
+    <!-- Add more case cards as needed -->
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea rows="5" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    &copy; 2026 Vuvu | Built with ❤️
+  </footer>
+
+</body>
+</html>
